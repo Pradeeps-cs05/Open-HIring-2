@@ -1,0 +1,4 @@
+﻿Student: Pradeep S (7376251MZ136)
+Challenge: Challenge 9 - Bosch DNA
+Timestamp: 2026-12-29 09:03:44
+Status: CLI navigation & file integrity verified.
